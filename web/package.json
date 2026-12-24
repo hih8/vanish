@@ -1,0 +1,22 @@
+{
+  "name": "vanish-web",
+  "version": "1.1.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node tools/generate.mjs",
+    "check": "tsc --noEmit",
+    "build": "node tools/build.mjs",
+    "test": "node tools/test.mjs",
+    "e2e": "node test/e2e.mjs"
+  },
+  "dependencies": {
+    "@zip.js/zip.js": "^2.28.1",
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2"
+  }
+}

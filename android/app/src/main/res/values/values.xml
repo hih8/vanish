@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Vanish</string>
+    <color name="window_background">#FAF8F5</color>
+    <color name="icon_background">#D13B2E</color>
+    <style name="Theme.Vanish" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+    </style>
+</resources>
